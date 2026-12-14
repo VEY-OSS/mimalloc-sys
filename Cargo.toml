@@ -1,6 +1,6 @@
 [package]
 name = "vey-mimalloc-sys"
-version = "0.3.2+3.7.0"
+version = "0.3.3+3.7.2"
 edition = "2024"
 links = "mimalloc"
 license = "Apache-2.0"
